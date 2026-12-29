@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cambodia Dev Jobs</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Cambodia Dev Jobs</h1>
+    <p>Software and IT openings from CamHR, Bongthom, Jobnet and Jobify, in one list.</p>
+  </header>
+  <main>
+    <form id="filters" role="search">
+      <input type="search" name="q" placeholder="Title, company or skill" aria-label="Search jobs">
+      <select name="track" aria-label="Job type">
+        <option value="software">Software development</option>
+        <option value="it">Other IT</option>
+        <option value="">All tech jobs</option>
+      </select>
+      <select name="location" aria-label="Location"><option value="">Any location</option></select>
+      <select name="source" aria-label="Job board"><option value="">All job boards</option></select>
+      <label><input type="checkbox" name="salary" value="1"> Salary shown</label>
+      <input type="hidden" name="skill">
+    </form>
+    <div id="skills" aria-label="Filter by skill"></div>
+    <p id="summary" role="status"></p>
+    <ul id="jobs"></ul>
+  </main>
+  <footer>
+    <div id="sources"></div>
+    <button id="refresh" type="button">Check for new jobs</button>
+    <span id="message" role="status"></span>
+  </footer>
+</body>
+</html>
